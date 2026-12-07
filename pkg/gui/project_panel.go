@@ -147,7 +147,7 @@ func (gui *Gui) creditsStr() string {
 	return strings.Join(
 		[]string{
 			lazypodmanTitle(),
-			"Copyright (c) 2026 Clara Vanacker — a fork of lazydocker by Jesse Duffield",
+			"Copyright (c) 2026 Clara Allioli — a fork of lazydocker by Jesse Duffield",
 			"Keybindings: https://github.com/ClaraVnk/lazypodman/blob/main/docs/keybindings",
 			"Config Options: https://github.com/ClaraVnk/lazypodman/blob/main/docs/Config.md",
 			"Raise an Issue: https://github.com/ClaraVnk/lazypodman/issues",

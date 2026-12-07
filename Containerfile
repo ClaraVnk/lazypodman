@@ -22,7 +22,7 @@ ARG BUILD_DATE
 ARG VCS_REF
 ARG VERSION
 LABEL \
-    org.opencontainers.image.authors="Clara Vanacker" \
+    org.opencontainers.image.authors="Clara Allioli" \
     org.opencontainers.image.created=$BUILD_DATE \
     org.opencontainers.image.version=$VERSION \
     org.opencontainers.image.revision=$VCS_REF \
